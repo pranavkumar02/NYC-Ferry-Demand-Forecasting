@@ -97,12 +97,15 @@ Ensemble models improve MAE by **~25%** over the naïve baseline, indicating mea
 
 ## 📁 Project Structure
 
-Python, Pandas, Scikit-learn, XGBoost, Tableau, VS Code
+```
 ├── notebooks/
-│ ├── 01_eda_nyc_ferry.ipynb
-│ ├── 02_feature_engineering.ipynb
-│ └── 03_model_training.ipynb
+│   ├── 01_eda_nyc_ferry.ipynb
+│   ├── 02_feature_engineering.ipynb
+│   └── 03_model_training.ipynb
 └── README.md
+```
+
+---
 
 ---
 
